@@ -14,6 +14,6 @@
 
 ### submit code
  - `git add -all`
- - `git commit -m 'I did this and that'
+ - `git commit -m 'I did this and that'`
  - `git push origin master`
  - go to the [repo on github](https://github.com/crypto-network/crypto-network) and submit a pull request referencing your issue
